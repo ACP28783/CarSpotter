@@ -26,11 +26,18 @@
   <section class="panel">
     <h2>New sighting</h2>
     <p class="muted">Take a photo or choose one from your library. Your original photo stays in this collection.</p>
-    <label class="photo-pick">
-      <span class="camera">＋</span>
-      <span><b>Add a car photo</b><small>Camera or photo library</small></span>
-      <input id="photoInput" type="file" accept="image/*" capture="environment">
-    </label>
+    <div class="photo-options">
+      <label class="photo-pick">
+        <span class="camera">📷</span>
+        <span><b>Take Photo</b><small>Open your camera</small></span>
+        <input id="cameraInput" type="file" accept="image/*" capture="environment">
+      </label>
+      <label class="photo-pick">
+        <span class="camera">▧</span>
+        <span><b>Choose Existing Photo</b><small>Browse your photo library</small></span>
+        <input id="libraryInput" type="file" accept="image/*">
+      </label>
+    </div>
     <div id="photoPreview" class="preview hidden">
       <img id="previewImg" alt="Selected car">
       <div class="preview-actions">
